@@ -21,7 +21,7 @@ public abstract class InGameHudMixin {
         at = @At(value = "INVOKE",
                  target = "Lnet/minecraft/client/gui/DrawContext;drawGuiTexture"),
         index = 0,
-        require = 0
+        require = 1
     )
     private RenderPipeline staticcrosshair$noInvert(RenderPipeline original) {
         return original == RenderPipelines.CROSSHAIR ? RenderPipelines.GUI_TEXTURED : original;
