@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "staticcrosshair",
+  "version": "${version}",
+  "name": "Static Crosshair",
+  "description": "Убирает инверсию цвета прицела: цвет статичный, а моды вроде Crosshair Indicator PLUS (AdvancedCrosshair) свободно его перекрашивают.",
+  "environment": "client",
+  "mixins": ["staticcrosshair.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  }
+}
